@@ -14,6 +14,7 @@ Os links abaixo sempre baixam a versão mais recente.
 |---|---|---|
 | 🖥️ Windows | [**Instalador .msi**](https://github.com/suportemvmsti/rustdesk/releases/latest/download/Suporte-MVMS-Ti-1.5.1-x64.msi) | Instalador padrão do Windows (recomendado) |
 | 🖥️ Windows | [Instalador .exe](https://github.com/suportemvmsti/rustdesk/releases/latest/download/Suporte-MVMS-Ti-1.5.1-x64.exe) | Abre o app na hora; instala pelo próprio app |
+| 🖥️ Windows 32 bits / Windows 7 | [Instalador x86 .exe](https://github.com/suportemvmsti/rustdesk/releases/latest/download/Suporte-MVMS-Ti-1.5.1-x86.exe) | Só para computadores antigos (interface clássica) |
 | 📱 Android | [**App .apk**](https://github.com/suportemvmsti/rustdesk/releases/latest/download/Suporte-MVMS-Ti-1.5.1-aarch64.apk) | Celulares atuais (quase todos) |
 | 📱 Android | [App .apk (32 bits)](https://github.com/suportemvmsti/rustdesk/releases/latest/download/Suporte-MVMS-Ti-1.5.1-armv7.apk) | Somente celulares antigos |
 
